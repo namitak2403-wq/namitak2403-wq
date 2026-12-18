@@ -75,7 +75,7 @@ Detail-oriented **Data Analyst (Fresher)** with a strong academic foundation in 
 | :--- | :--- | :--- | :--- |
 | **Data Analyst with Gen AI** | Adda247 Skills | Oct 25, 2026 | [Verify Credential](https://addaskills.edmingle.com/verify/C2473843) |
 | **IBM Generative AI Skills for Business Intelligence (BI)** | IBM | Aug 16, 2026 | [Verify Credential](https://courses.career247.skillsnetwork.site/certificates/85000502f7d24c1d9ecb67f73f63aae7) |
-| **IBM Generative AI Essentials** | IBM | Apr 12, 2026 | [Verify Credential](https://courses.career2403.skillsnetwork.site/certificates/a8e2fb03eb104c9f88b078ee90991152) |
+| **IBM Generative AI Essentials** | IBM | Apr 12, 2026 | [Verify Credential](https://courses.career247.skillsnetwork.site/certificates/a8e2fb03eb104c9f88b078ee90991152) |
 
 ---
 
