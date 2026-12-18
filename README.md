@@ -6,6 +6,7 @@
 
 [![Email](https://img.shields.io/badge/Email-namitak2403%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:namitak2403@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-namitak2403--wq-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/namitak2403-wq)
+[![Portfolio Repos](https://img.shields.io/badge/Portfolio%20Projects-7%20Repositories-0A66C2?style=flat-square)](#%EF%B8%8F-portfolio-projects-map)
 
 </div>
 
@@ -21,14 +22,38 @@ Detail-oriented **Data Analyst (Fresher)** with a strong academic foundation in 
 
 ---
 
-## 🛠️ Technical Skills & Core Competencies
+## 🌟 Featured Capstone Spotlight
 
-| Category | Skills & Tools |
-| :--- | :--- |
-| **Data Analysis & Programming** | Python, SQL, Microsoft Excel |
-| **Business Intelligence & Visualization** | Microsoft Power BI, Tableau |
-| **AI & Modern Analytics** | Generative AI Essentials, Generative AI for Business Intelligence (BI) |
-| **Domain & Accounting Tools** | Financial & Accounting Analysis, Educational Research, Tally ERP9 |
+### [🛍️ Black Friday Sales Analytics & Strategy](https://github.com/namitak2403-wq/black-friday-sales-capstone)
+**End-to-End Retail Analytics Pipeline:** `Excel Data Audit` → `MySQL Warehouse` → `Python EDA & Feature Engineering` → `SciPy Hypothesis Testing` → `Power BI Executive & Marketing Dashboards`
+- Analyzed **550,068 transactions** across **5,891 unique customers** (`₹5,095.81M` gross revenue, `₹9,263.97` avg purchase)
+- Validated demographic and regional spending drivers via **Welch's $t$-tests** and **One-Way ANOVA** (`p < 0.0001` for Gender, Age, and City Tier)
+- Delivered a **2-Page Executive Report**, **10-Slide Planning Blueprint**, **16-Slide Defense Deck**, and **2-Page Power BI Dashboard**
+
+---
+
+## 🗺️ Portfolio Projects Map
+
+| # | Project Repository | Focus Area | Tools & Stack | Dataset Scale | Key Deliverable / Outcome |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| **1** | [**black-friday-sales-capstone**](https://github.com/namitak2403-wq/black-friday-sales-capstone) | End-to-End Retail BI Capstone | `Excel` · `MySQL` · `Python` · `SciPy` · `Power BI` | `550,068` orders | VIP cohort strategy (`3.2x` multi-category LTV) & regional AOV roadmap |
+| **2** | [**customer-rfm-segmentation-python**](https://github.com/namitak2403-wq/customer-rfm-segmentation-python) | RFM & Pareto Segmentation | `Python` · `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` | `1,000` customers / `23,050` txns | 7 behavioral segments (`₹23.05M` spend); proved top 20% = `27.03%` revenue |
+| **3** | [**retail-store-sql-analytics**](https://github.com/namitak2403-wq/retail-store-sql-analytics) | Relational DB & Querying | `MySQL 8.0` · `DDL/DML` · `Joins` · `Subqueries` | `6` tables / `2,131` records | Normalized `retail_store` schema + 42 queries across 6 mastery levels |
+| **4** | [**customer-insights-statistical-analysis**](https://github.com/namitak2403-wq/customer-insights-statistical-analysis) | Inferential Statistics | `Python` · `SciPy` · `Seaborn` · `$t$-test` · `ANOVA` | `10,675` rows → `1,000` users | Tested Gender, Education, Age & State (`p > 0.43`); shifted strategy to behavior |
+| **5** | [**student-social-media-powerbi**](https://github.com/namitak2403-wq/student-social-media-powerbi) | Behavioral BI Dashboard | `Microsoft Power BI` · `Data Modeling` · `Drill-Through` | `705` students / `110` countries | 6-page report uncovering usage vs. sleep (`r = -0.791`) & mental health (`r = -0.945`) |
+| **6** | [**us-real-estate-sales-tableau**](https://github.com/namitak2403-wq/us-real-estate-sales-tableau) | Real Estate Market BI | `Tableau Desktop` · `Parameters` · `Geospatial Maps` | `526,276` sales (`~$234.63B`) | 7 sheets, 2 dashboards & dynamic `Sale Amount` / `Assessed Value` switcher |
+| **7** | [**amazon-sales-logistics-excel**](https://github.com/namitak2403-wq/amazon-sales-logistics-excel) | Sales & Fulfillment Analytics | `Microsoft Excel` · `XLOOKUP` · `Pivot Tables` · `KPIs` | `100` orders (`2023`) | Consolidated 4-sheet model tracking `$13,656` effective sales & regional SLA risk |
+
+---
+
+## 🛠️ Technical Skills & Project Proof Matrix
+
+| Category | Skills & Tools | Applied In Portfolio |
+| :--- | :--- | :--- |
+| **Data Analysis & Programming** | Python (`Pandas`, `NumPy`, `SciPy`, `Matplotlib`, `Seaborn`), SQL (`MySQL`), Microsoft Excel (`XLOOKUP`, Pivots) | [`black-friday-sales-capstone`](https://github.com/namitak2403-wq/black-friday-sales-capstone) · [`customer-rfm-segmentation-python`](https://github.com/namitak2403-wq/customer-rfm-segmentation-python) · [`retail-store-sql-analytics`](https://github.com/namitak2403-wq/retail-store-sql-analytics) · [`customer-insights-statistical-analysis`](https://github.com/namitak2403-wq/customer-insights-statistical-analysis) · [`amazon-sales-logistics-excel`](https://github.com/namitak2403-wq/amazon-sales-logistics-excel) |
+| **Business Intelligence & Visualization** | Microsoft Power BI, Tableau | [`student-social-media-powerbi`](https://github.com/namitak2403-wq/student-social-media-powerbi) · [`us-real-estate-sales-tableau`](https://github.com/namitak2403-wq/us-real-estate-sales-tableau) · [`black-friday-sales-capstone`](https://github.com/namitak2403-wq/black-friday-sales-capstone) |
+| **AI & Modern Analytics** | Generative AI Essentials, Generative AI for Business Intelligence (BI) | IBM & Adda247 Certifications |
+| **Domain & Accounting Tools** | Financial & Accounting Analysis, Educational Research, Tally ERP9 | M.Com. (Finance), B.Com. (Hons.), NCERT & ICSSR |
 
 ---
 
